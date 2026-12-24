@@ -1,3 +1,5 @@
-# 📖 Educations
-- *2023.09 - present*, Ph.D. Student, National Key Lab of Wireless Communications, University of Electronic Science and Technology of China, Chengdu.
-- *2019.09 - 2023.06*, Undergraduate, School of Communication Engineering and Telecommunication, Chongqing University of Post and Telecommunication, Chongqing.
+# 📖 Education
+
+- *2026.03 – present*: Ph.D. Student in Information and Communication Engineering, University of Electronic Science and Technology of China.
+- *2023.09 – 2026.03*: M.S. in Information and Communication Engineering, University of Electronic Science and Technology of China.
+- *2019.09 – 2023.06*: B.S. in Communication Engineering, Chongqing University of Posts and Telecommunications.

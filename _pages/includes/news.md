@@ -1,6 +1,8 @@
 # 🔥 News
-- *2026.10* One co-authored paper was accepted by IEEE Transactions on Wireless Communications.
-- *2026.10* I was selected for the Doctoral Student Program of the Young Scientific and Technological Talent Cultivation Project by the China Association for Science and Technology in 2026.
-- *2026.10* My first-author paper titled "Movable Antenna Enhanced Near-Field Imaging" was accepted by IEEE GLOBECOM Workshops.
-- *2026.04* My first-author paper titled "Energy-Efficient Movable Antennas: Mechanical Power Modeling and Performance Optimization" was accepted by IEEE Transactions on Wireless Communications.
-- *2025.08* My first-author paper titled "Mechanical Power Modeling and Energy Efficiency Maximization for Movable Antenna Systems" was accepted by IEEE GLOBECOM.
+
+- **Dec. 2026:** Our paper on practical movable-antenna position optimization was accepted for publication in *IEEE Communications Magazine*.
+- **Oct. 2026:** A co-authored paper was accepted for publication in *IEEE Transactions on Wireless Communications*.
+- **Oct. 2026:** I was selected for the 2026 Young Scientific and Technological Talent Cultivation Program for Doctoral Students by the China Association for Science and Technology (CAST).
+- **Oct. 2026:** My paper “Movable Antenna Enhanced Near-Field Imaging” was accepted at IEEE GLOBECOM Workshops 2026.
+- **Apr. 2026:** My paper “Energy-Efficient Movable Antennas: Mechanical Power Modeling and Performance Optimization” was accepted for publication in *IEEE Transactions on Wireless Communications*.
+- **Aug. 2025:** My paper “Mechanical Power Modeling and Energy Efficiency Maximization for Movable Antenna Systems” was accepted at IEEE GLOBECOM 2025.
